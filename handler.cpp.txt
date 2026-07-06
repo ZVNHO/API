@@ -1,0 +1,13 @@
+//handler.cpp
+#include "std.h"
+
+LRESULT OnCreate(HWND hwnd, WPARAM wParam, LPARAM lParam)
+{
+	return 0;
+}
+
+LRESULT OnDestroy(HWND hwnd, WPARAM wParam, LPARAM lParam)
+{
+	PostQuitMessage(0);
+	return 0;
+}

@@ -1,0 +1,9 @@
+//handler.h
+//메세지 핸들러 : 메세지를 처리하는 함수
+//WM_CREATE -> OnCreate
+//WN_LBUTTONDOWN -> OnLButtonDown
+#pragma once
+
+LRESULT OnCreate(HWND hwnd, WPARAM wParam, LPARAM lParam);
+
+LRESULT OnDestroy(HWND hwnd, WPARAM wParam, LPARAM lParam);
